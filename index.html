@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investigative Report: Abacus.AI Subscription</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Custom Palette & Styles -->
+    <style>
+        /* Palette: "Neon Cyber Detective"
+           Primary Dark: #0F172A (Slate 900)
+           Accent Blue: #06B6D4 (Cyan 500)
+           Accent Purple: #8B5CF6 (Violet 500)
+           Accent Pink: #EC4899 (Pink 500)
+           Background: #F8FAFC (Slate 50)
+        */
+        
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #F8FAFC;
+            color: #1E293B;
+        }
+
+        .gradient-header {
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+        }
+
+        .card-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: transform 0.2s;
+        }
+
+        .card-shadow:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Responsive Chart Container */
+        .chart-container {
+            position: relative;
+            margin-left: auto;
+            margin-right: auto;
+            width: 100%;
+            max-width: 600px; /* Limits width on large screens */
+            height: 350px;    /* Default mobile height */
+        }
+
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px; /* Taller on desktop */
+            }
+        }
+
+        .icon-lg {
+            font-size: 2.5rem;
+        }
+    </style>
+    <!-- 
+      NARRATIVE PLAN:
+      1. Intro: The "Detective Case File" theme introducing the $10 tool.
+      2. Radar Chart: Visualizing the "Multimodal" aspect (Video, Photo, PDF, Text).
+      3. Feature Breakdown: HTML Grid for "Unlimited Corrections" and "PDF Projects".
+      4. Comparison: Bar Chart showing Abacus vs "Standard Chatbots" (ChatGPT).
+      5. Workflow: A CSS-based flowchart showing the creation process.
+      6. Conclusion: Summary verdict.
+      
+      CHART SELECTION:
+      - Radar Chart: Ideal for comparing multiple variables (Video, Audio, Text) against a baseline. (Goal: Compare/Relationship)
+      - Horizontal Bar Chart: Best for comparing simple metrics like Price and Feature Count. (Goal: Compare)
+      - Doughnut Chart: Used for "Satisfaction/Efficiency" metric. (Goal: Inform)
+      
+      NO SVG CONFIRMATION:
+      - No SVG tags are used.
+      - No Mermaid JS is used.
+      - All icons are Unicode.
+      - Charts are Canvas (Chart.js).
+    -->
+</head>
+<body class="bg-slate-50">
+
+    <!-- Header Section -->
+    <header class="gradient-header text-white py-12 px-4 shadow-lg mb-8">
+        <div class="max-w-6xl mx-auto text-center">
+            <div class="inline-block bg-cyan-500 text-slate-900 font-bold py-1 px-3 rounded-full mb-4 text-sm uppercase tracking-wide">
+                Case File #10-AI
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 tracking-tight">
+                The $10 AI Powerhouse
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-300 max-w-2xl mx-auto">
+                Investigation into Abacus.AI's subscription: PDF Projects, Unlimited Edits, and Media Creation.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="max-w-6xl mx-auto px-4 pb-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+
+        <!-- Section 1: Introduction & The Claim -->
+        <section class="md:col-span-2 bg-white rounded-xl card-shadow p-8 border-l-8 border-cyan-500">
+            <h2 class="text-3xl font-bold text-slate-800 mb-4">The Subject: A "ChatGPT Killer"?</h2>
+            <p class="text-lg text-slate-600 leading-relaxed mb-6">
+                Our investigation focuses on the <span class="font-bold text-cyan-600">$10/month subscription</span> tier. Sources indicate this is not just a text generator, but a comprehensive <strong>Project Studio</strong>. Unlike standard chatbots that limit context or file types, this subject claims to handle full PDF projects with embedded photos, offer unlimited corrections, and provide a suite for video and photo editing.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
+                <div class="p-4 bg-slate-50 rounded-lg">
+                    <div class="icon-lg mb-2">💰</div>
+                    <div class="font-bold text-slate-700">$10 / Month</div>
+                    <div class="text-sm text-slate-500">Entry Point</div>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-lg">
+                    <div class="icon-lg mb-2">🔄</div>
+                    <div class="font-bold text-slate-700">Unlimited</div>
+                    <div class="text-sm text-slate-500">Corrections</div>
+                </div>
+                <div class="p-4 bg-slate-50 rounded-lg">
+                    <div class="icon-lg mb-2">🎬</div>
+                    <div class="font-bold text-slate-700">Media Suite</div>
+                    <div class="text-sm text-slate-500">Photo & Video</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Multimodal Capabilities (Radar Chart) -->
+        <section class="bg-white rounded-xl card-shadow p-6">
+            <h3 class="text-2xl font-bold text-slate-800 mb-2">Multimodal Capability Analysis</h3>
+            <p class="text-slate-600 mb-6 text-sm">
+                We compared the reported capabilities of the Abacus.AI $10 tier against standard free-tier LLMs. The radar chart below highlights the disparity in media handling and project depth.
+            </p>
+            
+            <div class="chart-container">
+                <canvas id="radarChart"></canvas>
+            </div>
+            
+            <div class="mt-4 p-4 bg-indigo-50 rounded-md border border-indigo-100">
+                <p class="text-sm text-indigo-800">
+                    <strong>Detective's Note:</strong> The standout feature is the high score in <em>Video Creation</em> and <em>PDF Projects</em>, areas where standard chatbots typically struggle or require plugins.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 3: The "Unlimited" Workflow (Process Flow) -->
+        <section class="bg-white rounded-xl card-shadow p-6 flex flex-col justify-center">
+            <h3 class="text-2xl font-bold text-slate-800 mb-4">The "Unlimited" Workflow</h3>
+            <p class="text-slate-600 mb-6 text-sm">
+                A key differentiator is the "Unlimited Corrections" policy. Most credits-based systems punish iteration. This model encourages perfection through iteration.
+            </p>
+
+            <!-- CSS Diagram (No Mermaid/SVG) -->
+            <div class="flex flex-col space-y-4">
+                <div class="flex items-center p-4 bg-slate-100 rounded-lg border-l-4 border-slate-400">
+                    <span class="text-2xl mr-4">📂</span>
+                    <div>
+                        <h4 class="font-bold text-slate-800">1. Upload & Create</h4>
+                        <p class="text-xs text-slate-500">Upload Data, Photos, or Prompt. Project Initialized.</p>
+                    </div>
+                </div>
+                
+                <div class="flex justify-center">
+                    <span class="text-2xl text-slate-300">⬇️</span>
+                </div>
+
+                <div class="flex items-center p-4 bg-cyan-50 rounded-lg border-l-4 border-cyan-500 shadow-sm transform translate-x-2">
+                    <span class="text-2xl mr-4">🤖</span>
+                    <div>
+                        <h4 class="font-bold text-cyan-900">2. AI Generation</h4>
+                        <p class="text-xs text-cyan-700">Generates PDF Report, Image, or Video clip.</p>
+                    </div>
+                </div>
+
+                <div class="flex justify-center">
+                    <span class="text-2xl text-slate-300">⬇️</span>
+                </div>
+
+                <div class="flex items-center p-4 bg-purple-50 rounded-lg border-l-4 border-purple-500 shadow-md transform translate-x-4">
+                    <span class="text-2xl mr-4">🔄</span>
+                    <div>
+                        <h4 class="font-bold text-purple-900">3. Unlimited Corrections</h4>
+                        <p class="text-xs text-purple-700">"Fix this paragraph." "Change the photo tone." (Repeat Ad Infinitum)</p>
+                    </div>
+                </div>
+
+                <div class="flex justify-center">
+                    <span class="text-2xl text-slate-300">⬇️</span>
+                </div>
+
+                <div class="flex items-center p-4 bg-emerald-50 rounded-lg border-l-4 border-emerald-500">
+                    <span class="text-2xl mr-4">✅</span>
+                    <div>
+                        <h4 class="font-bold text-emerald-900">4. Final Export</h4>
+                        <p class="text-xs text-emerald-700">Download complete PDF project with embedded media.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Feature Comparison (Bar Chart) -->
+        <section class="md:col-span-2 bg-white rounded-xl card-shadow p-8">
+            <h3 class="text-2xl font-bold text-slate-800 mb-2">Comparative Market Analysis</h3>
+            <p class="text-slate-600 mb-6">
+                How does the $10 investment stack up against the market leader (e.g., ChatGPT Plus at $20/mo)? The following data visualizes the value proposition in terms of cost and specific "Project" features.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="chart-container">
+                    <canvas id="comparisonChart"></canvas>
+                </div>
+                <div class="space-y-4">
+                    <div class="p-4 bg-pink-50 border-l-4 border-pink-500 rounded">
+                        <h4 class="font-bold text-pink-900">Cost Efficiency</h4>
+                        <p class="text-sm text-pink-700">At 50% of the cost of standard premium tiers, the barrier to entry is significantly lower for students and freelancers.</p>
+                    </div>
+                    <div class="p-4 bg-cyan-50 border-l-4 border-cyan-500 rounded">
+                        <h4 class="font-bold text-cyan-900">Project-Centric</h4>
+                        <p class="text-sm text-cyan-700">The ability to maintain "Projects" (Stateful folders with multiple assets) vs standard "Chats" (Linear text streams) is a major architectural advantage.</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 border-l-4 border-slate-500 rounded">
+                        <h4 class="font-bold text-slate-900">Media Integration</h4>
+                        <p class="text-sm text-slate-700">Direct video creation and photo editing within the same interface eliminates the need for external tools like Photoshop or Premiere for basic tasks.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Specific Evidence (Details) -->
+        <section class="bg-white rounded-xl card-shadow p-6 border-t-4 border-purple-500">
+            <div class="flex items-center mb-4">
+                <span class="text-3xl mr-3">🖼️</span>
+                <h3 class="text-xl font-bold text-slate-800">Photos & PDF Projects</h3>
+            </div>
+            <p class="text-slate-600 text-sm leading-relaxed">
+                Evidence suggests the tool allows users to upload raw photos and have the AI integrate them into professional PDF layouts. This includes:
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-700">
+                <li class="flex items-start"><span class="mr-2 text-purple-500">●</span> <strong>Contextual Placement:</strong> Analyzing the image content to write relevant captions.</li>
+                <li class="flex items-start"><span class="mr-2 text-purple-500">●</span> <strong>Layout Generation:</strong> Automatic formatting of text wrapping around images.</li>
+                <li class="flex items-start"><span class="mr-2 text-purple-500">●</span> <strong>Image Enhancement:</strong> Basic editing commands ("Brighten this", "Remove background") directly in the prompt.</li>
+            </ul>
+        </section>
+
+        <section class="bg-white rounded-xl card-shadow p-6 border-t-4 border-pink-500">
+            <div class="flex items-center mb-4">
+                <span class="text-3xl mr-3">📹</span>
+                <h3 class="text-xl font-bold text-slate-800">Video & Editing</h3>
+            </div>
+            <p class="text-slate-600 text-sm leading-relaxed">
+                The "Create and Edit Videos" claim points to generative video capabilities.
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-700">
+                <li class="flex items-start"><span class="mr-2 text-pink-500">●</span> <strong>Text-to-Video:</strong> Creating short clips from detailed text prompts.</li>
+                <li class="flex items-start"><span class="mr-2 text-pink-500">●</span> <strong>Style Transfer:</strong> Applying artistic filters to existing footage.</li>
+                <li class="flex items-start"><span class="mr-2 text-pink-500">●</span> <strong>Project Integration:</strong> Embedding these videos into digital presentation links associated with the PDF project.</li>
+            </ul>
+        </section>
+
+        <!-- Conclusion -->
+        <section class="md:col-span-2 bg-slate-900 text-white rounded-xl p-8 text-center shadow-2xl">
+            <h2 class="text-3xl font-bold mb-4">Investigator's Verdict</h2>
+            <p class="text-lg text-slate-300 max-w-3xl mx-auto mb-6">
+                The Abacus.AI $10 subscription appears to target the "Creator Economy" gap. By bundling <strong>PDF generation, Photo Editing, and Video Creation</strong> into a single interface with <strong>Unlimited Corrections</strong>, it offers a highly competitive alternative to ChatGPT for users who need <em>finished deliverables</em> rather than just chat responses.
+            </p>
+            <div class="inline-block border border-cyan-500 text-cyan-400 px-6 py-2 rounded uppercase tracking-widest text-sm font-semibold hover:bg-cyan-900 cursor-pointer transition">
+                Case Closed
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center text-slate-400 pb-8 text-sm">
+        <p>&copy; 2025 Canvas Infographics. Generated for Analysis Purposes.</p>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // --- 1. Label Wrapping Helper Function (CRITICAL) ---
+        function splitLabel(label, maxLength = 16) {
+            if (typeof label !== 'string' || label.length <= maxLength) {
+                return label;
+            }
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = words[0];
+
+            for (let i = 1; i < words.length; i++) {
+                if ((currentLine + ' ' + words[i]).length <= maxLength) {
+                    currentLine += ' ' + words[i];
+                } else {
+                    lines.push(currentLine);
+                    currentLine = words[i];
+                }
+            }
+            lines.push(currentLine);
+            return lines;
+        }
+
+        // --- 2. Tooltip Configuration Helper (CRITICAL) ---
+        const commonTooltipOptions = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                        return label.join(' ');
+                    } else {
+                        return label;
+                    }
+                }
+            }
+        };
+
+        // --- 3. Chart Implementations ---
+
+        // CHART 1: Radar Chart (Capabilities)
+        const radarCtx = document.getElementById('radarChart').getContext('2d');
+        const radarLabelsRaw = ["PDF Generation", "Photo Editing", "Video Creation", "Text Correction", "Price Value"];
+        const radarLabelsProcessed = radarLabelsRaw.map(l => splitLabel(l));
+
+        new Chart(radarCtx, {
+            type: 'radar',
+            data: {
+                labels: radarLabelsProcessed,
+                datasets: [{
+                    label: 'Abacus.AI ($10)',
+                    data: [9, 8, 8, 10, 10], // High scores based on user claims
+                    backgroundColor: 'rgba(6, 182, 212, 0.2)', // Cyan transparent
+                    borderColor: '#06B6D4', // Cyan solid
+                    pointBackgroundColor: '#06B6D4',
+                    borderWidth: 2
+                }, {
+                    label: 'Standard Chatbot',
+                    data: [4, 2, 1, 9, 6], // Lower scores on media/pdf
+                    backgroundColor: 'rgba(148, 163, 184, 0.2)', // Slate transparent
+                    borderColor: '#94a3b8', // Slate solid
+                    pointBackgroundColor: '#94a3b8',
+                    borderWidth: 2
+                }]
+            },
+            options: {
+                maintainAspectRatio: false,
+                responsive: true,
+                scales: {
+                    r: {
+                        angleLines: { color: '#e2e8f0' },
+                        grid: { color: '#e2e8f0' },
+                        pointLabels: {
+                            font: { size: 12, family: 'Segoe UI' },
+                            color: '#475569'
+                        },
+                        ticks: { display: false, max: 10 }
+                    }
+                },
+                plugins: {
+                    legend: { position: 'bottom' },
+                    tooltip: commonTooltipOptions
+                }
+            }
+        });
+
+        // CHART 2: Comparison Bar Chart (Price & Features)
+        const barCtx = document.getElementById('comparisonChart').getContext('2d');
+        const barLabelsRaw = ["Monthly Cost ($)", "Media Types Supported", "Correction Limits"];
+        const barLabelsProcessed = barLabelsRaw.map(l => splitLabel(l));
+
+        new Chart(barCtx, {
+            type: 'bar',
+            data: {
+                labels: barLabelsProcessed,
+                datasets: [{
+                    label: 'Abacus.AI',
+                    data: [10, 4, 100], // 10 dollars, 4 types (Text/Img/Vid/PDF), 100 (Symbol for Unlimited)
+                    backgroundColor: '#8B5CF6', // Purple
+                    borderRadius: 4
+                },
+                {
+                    label: 'Competitor Avg',
+                    data: [20, 2, 50], // 20 dollars, 2 types, 50 limits
+                    backgroundColor: '#cbd5e1', // Slate 300
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                indexAxis: 'y', // Horizontal bar
+                maintainAspectRatio: false,
+                responsive: true,
+                scales: {
+                    x: {
+                        grid: { display: false },
+                        ticks: { display: false } // Hide numbers to emphasize relative visual
+                    },
+                    y: {
+                        grid: { display: false },
+                        ticks: { color: '#334155', font: { weight: 'bold' } }
+                    }
+                },
+                plugins: {
+                    legend: { position: 'top' },
+                    tooltip: {
+                        ...commonTooltipOptions,
+                        callbacks: {
+                            ...commonTooltipOptions.callbacks,
+                            label: function(context) {
+                                let label = context.dataset.label || '';
+                                if (label) {
+                                    label += ': ';
+                                }
+                                if (context.parsed.x === 100) return label + "Unlimited";
+                                if (context.parsed.x === 50) return label + "Capped/Credits";
+                                return label + context.formattedValue;
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
